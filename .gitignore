@@ -1,0 +1,12 @@
+# Ignore downloaded installers (too large for git)
+*.msi
+*.exe
+*.zip
+
+# Ignore cloned source repos
+tools/RevitAPISamples/
+tools/RevitLookup/
+
+# OS files
+Thumbs.db
+.DS_Store
